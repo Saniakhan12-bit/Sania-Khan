@@ -1,0 +1,25 @@
+import React from 'react';
+import { MessageCircle } from 'lucide-react';
+
+const WhatsAppButton = () => {
+  const phoneNumber = "923111777794"; // Updated number
+  const message = encodeURIComponent("Hi, I’m interested in your real estate projects");
+  const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
+
+  return (
+    <a
+      href={whatsappUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-all duration-300 group"
+      aria-label="Contact on WhatsApp"
+    >
+      <MessageCircle size={32} />
+      <span className="absolute right-full mr-4 top-1/2 -translate-y-1/2 bg-white text-gray-800 px-4 py-2 rounded-lg text-sm font-bold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none border border-gray-100">
+        Chat with us
+      </span>
+    </a>
+  );
+};
+
+export default WhatsAppButton;

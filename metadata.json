@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Ideas | The Next Generation",
+  "description": "Premium real estate development, consultancy, and marketing firm based in Islamabad, Pakistan.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
